@@ -2,6 +2,16 @@
 
 SAX-based imzML 1.1.0 parser modelled on the OpenMS `MzMLHandler` architecture.
 
+
+## Where this work is used
+
+This parser was my Google Summer of Code 2026 project with OpenMS (mentor: Timo Sachsenberg). The design here was carried into OpenMS itself:
+
+- **Merged into OpenMS:** native imzML reading and writing, [OpenMS #9454](https://github.com/OpenMS/OpenMS/pull/9454), plus follow-ups for on-disc ion images ([#9654](https://github.com/OpenMS/OpenMS/pull/9654)), documentation ([#9745](https://github.com/OpenMS/OpenMS/pull/9745)) and per-peak ion mobility ([#9908](https://github.com/OpenMS/OpenMS/pull/9908)). It ships in the OpenMS 3.6.0 release (30 September 2026).
+- **Poster and abstract:** Boschmann P., Sarna A., Sachsenberg T., *Bringing mass spectrometry imaging into OpenMS: enabling standardized quality control and customizable processing* (University of Tübingen). [Poster (PDF)](https://drive.google.com/file/d/1icVOSGaMw9fslLLyPv6aq0uGDJMkknAG/view?usp=sharing)
+- **Related paper:** Bielow C. et al., *mzQC: a versatile way to communicate quality information for biological mass spectrometry*, bioRxiv 2026, [doi:10.64898/2026.10.02.756144](https://www.biorxiv.org/content/10.64898/2026.10.02.756144v1). Its use cases include spatially resolved mass spectrometry imaging; Patrick Boschmann and Timo Sachsenberg are co-authors.
+- **Project pages:** [GSoC 2026 project](https://summerofcode.withgoogle.com/archive/2026/projects/hCRfJoNQ) · [GSoC write-up](https://gsoc-aditya-sarna.vercel.app/)
+
 ---
 
 ## Architecture
